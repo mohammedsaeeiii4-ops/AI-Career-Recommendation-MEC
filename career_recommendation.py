@@ -1,5 +1,5 @@
 def recommend_careers(gpa, grades, careers):
-    gpa_threshold = 2.0
+    gpa_threshold = 2.2
     min_score = 60
     recommendations = []
 
@@ -20,7 +20,7 @@ def recommend_careers(gpa, grades, careers):
 
         score += gpa * 10
 
-        # if–else inside loop
+        # if-else-adjustment
         if score >= min_score:
             recommendations.append((career["name"], score))
 
