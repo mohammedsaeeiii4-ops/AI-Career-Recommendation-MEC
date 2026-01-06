@@ -18,7 +18,7 @@ def recommend_careers(gpa, grades, careers):
             else:
                 score += 50 * weight
 
-        score += gpa * 10
+        score += gpa * 12
 
         # if–else inside loop
         if score >= min_score:
